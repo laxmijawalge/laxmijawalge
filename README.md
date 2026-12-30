@@ -20,8 +20,6 @@ I'm an aspiring Data Analyst interested in exploring data, learning new technolo
 
 ## 📜 Certifications
 
-## 📜 Certifications
-
 - Python for Data Science – Cognitive Class
 - Machine Learning with Python – IBM (Cognitive Class)
 - Data Structures and Algorithms – ExcelR
