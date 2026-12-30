@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Laxmi Jawalge 👋
 
-<!--
-**laxmijawalge/laxmijawalge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BSc Data Science Student
 
-Here are some ideas to get you started:
+I'm an aspiring Data Analyst interested in exploring data, learning new technologies, and solving real-world problems through data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Technical Skills
+
+- Python
+- SQL
+- Microsoft Excel
+- Data Analysis
+- Statistics
+
+## 📊 Projects
+
+### Sales Analysis Dashboard
+- Created a sales analysis dashboard using Excel 
+- Explored sales data and created visualizations to understand business performance.
+
+## 📜 Certifications
+
+## 📜 Certifications
+
+- Python for Data Science – Cognitive Class
+- Machine Learning with Python – IBM (Cognitive Class)
+- Data Structures and Algorithms – ExcelR
+
+## 🌱 Currently Learning
+
+- Data Science
+- Data Analysis
+- Python and SQL
+
+## 🎯 Career Goal
+
+To become a skilled Data Analyst and build practical projects using data.
+
+## 📫 Connect with Me
+
+- LinkedIn: Add your LinkedIn profile link
+
+---
+⭐ Thank you for visiting my GitHub profile!
